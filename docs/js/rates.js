@@ -2,5 +2,5 @@ const GSPC=;
 const TA_125=;
 const USD_ILS=;
 const EUR_ILS=;
-const SAMPLE_TIME="Fri Jan 1 04:56:29 UTC 2027";
+const SAMPLE_TIME="Sat Jan 2 04:28:59 UTC 2027";
 
